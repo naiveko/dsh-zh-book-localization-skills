@@ -1,0 +1,9 @@
+# 文本文件统一存 LF，检出也保持 LF，避免跨机器脚本因 CRLF 失效
+* text=auto eol=lf
+
+# Windows 批处理必须 CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# EPUB 成品按二进制原样保存
+*.epub binary
